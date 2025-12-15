@@ -4,6 +4,7 @@
 
 © 2025 Dave Zimmerman  
 Licensed under Creative Commons Attribution–NonCommercial–ShareAlike 4.0 (CC BY-NC-SA 4.0)
+
 Not affiliated with other projects named “Arbiter”; this repository contains a tabletop RPG adjudication framework.
 
 ---
